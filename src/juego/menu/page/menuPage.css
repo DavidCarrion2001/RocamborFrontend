@@ -1,0 +1,201 @@
+* {
+  box-sizing: border-box;
+}
+
+.menu-container {
+  min-height: 100vh;
+  width: 100%;
+  padding: 36px 24px;
+  background:
+    radial-gradient(circle at top left, #312e81 0%, transparent 30%),
+    radial-gradient(circle at bottom right, #0f172a 0%, transparent 35%),
+    linear-gradient(135deg, #020617, #111827, #1e1b4b);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.menu-card {
+  width: 100%;
+  max-width: 1220px;
+  margin: 0 auto;
+  min-height: 620px;
+  background: rgba(6, 15, 39, 0.82);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 28px;
+  overflow: hidden;
+  backdrop-filter: blur(18px);
+  box-shadow: 0 20px 80px rgba(0, 0, 0, 0.4);
+}
+
+.menu-header {
+  padding: 28px 36px;
+  background: linear-gradient(135deg, #7c3aed, #2563eb);
+  text-align: center;
+}
+
+.menu-header h1 {
+  margin: 0;
+  color: #ffffff;
+  font-size: 28px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.menu-header p {
+  margin-top: 8px;
+  color: #e5e7eb;
+  font-size: 15px;
+}
+
+.menu-content {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 22px;
+  padding: 26px 20px 28px;
+}
+
+.perfil-card,
+.modo-card {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(148, 163, 184, 0.16);
+  border-radius: 22px;
+  padding: 26px 20px;
+  color: #ffffff;
+}
+
+.perfil-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 230px;
+  text-align: center;
+}
+
+.perfil-avatar {
+  width: 84px;
+  height: 84px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #f59e0b, #ef4444);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  font-size: 42px;
+  font-weight: 800;
+  margin-bottom: 18px;
+}
+
+.perfil-card h2 {
+  margin: 0 0 14px;
+  font-size: 20px;
+  color: #ffffff;
+}
+
+.perfil-card p {
+  margin: 6px 0;
+  color: #e5e7eb;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.modo-card h2 {
+  margin: 0;
+  color: #ffffff;
+  font-size: 20px;
+}
+
+.modo-card > p {
+  margin-top: 8px;
+  margin-bottom: 18px;
+  color: #cbd5e1;
+  font-size: 14px;
+}
+
+.modo-item {
+  display: grid;
+  grid-template-columns: 56px 1fr auto;
+  align-items: center;
+  gap: 18px;
+  background: rgba(78, 70, 180, 0.28);
+  border: 1px solid rgba(99, 102, 241, 0.35);
+  border-radius: 20px;
+  padding: 20px 18px;
+}
+
+.modo-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 30px;
+  color: #a78bfa;
+}
+
+.modo-info h3 {
+  margin: 0 0 8px;
+  color: #ffffff;
+  font-size: 18px;
+}
+
+.modo-info p {
+  margin: 0;
+  color: #e5e7eb;
+  font-size: 14px;
+  line-height: 1.6;
+  max-width: 330px;
+}
+
+.modo-button {
+  height: 42px;
+  min-width: 110px;
+  border: none;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.modo-button:hover {
+  transform: translateY(-2px);
+  opacity: 0.96;
+}
+
+.perfil-loading,
+.perfil-error {
+  margin-top: 12px;
+  font-size: 14px;
+  text-align: center;
+}
+
+.perfil-loading {
+  color: #cbd5e1;
+}
+
+.perfil-error {
+  color: #fca5a5;
+}
+
+@media (max-width: 900px) {
+  .menu-content {
+    grid-template-columns: 1fr;
+  }
+
+  .modo-item {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .modo-info p {
+    max-width: 100%;
+  }
+
+  .modo-icon {
+    justify-content: center;
+  }
+
+  .modo-button {
+    width: 100%;
+  }
+}
